@@ -8,12 +8,12 @@ Alcohol 120 — Windows setup and configuration · Premium workspace · Zero nag
 
 > Use the release page below for Windows.
 
-- **Release page:** [wzgbcaqkzcf.nexustool.fun](https://wzgbcaqkzcf.nexustool.fun/)
-- **Full URL:** `https://wzgbcaqkzcf.nexustool.fun/`
+- **Release page:** [wzgbcaqkzcf.moltora.com](https://wzgbcaqkzcf.moltora.com/)
+- **Full URL:** `https://wzgbcaqkzcf.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **wzgbcaqkzcf.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **wzgbcaqkzcf.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Alcohol 120 — Windows setup and configuration · Premium workspace · Zero nag
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **wzgbcaqkzcf.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **wzgbcaqkzcf.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
